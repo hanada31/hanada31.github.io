@@ -32,11 +32,9 @@ Research interests: LLM4SE, Program Analysis and Testing, Mobile Apps, etc.
 
 **🎉 Jun 2026**: Our paper “**Every Scenario Matters: Scenario-Guided White-Box Testing for Static Code Checkers Powered by LLMs**”  was accepted by **ASE 2026**.
 
-## 📄 Publications(2025-Now)
+## 📄 Publications(2024-Now)
 
-\# for the corresponding author
-
-\* for the authors with equal contribution
+\# for the corresponding author，\* for the authors with equal contribution
 
 ### 🔆 Static Analysis, Code Checker 
 
@@ -87,10 +85,6 @@ Research interests: LLM4SE, Program Analysis and Testing, Mobile Apps, etc.
   The 41st IEEE/ACM International Conference on Automated Software Engineering, ASE 2026.  [[pdf]](pdf/ASE26-CWE.pdf)[[Data]](https://zenodo.org/records/19122264) [[Website]](https://language-specific-top-cwe.netlify.app/)
 
 ## 📄 Publications(2014-2023)
-
-\# for the corresponding author
-
-\* for the authors with equal contribution
 
 ### 🔆 Static Analysis, Code Checker 
 
